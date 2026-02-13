@@ -1,0 +1,128 @@
++ADwAIQ-DOCTYPE html+AD4-
++ADw-html lang+AD0AIg-en+ACIAPg-
++ADw-head+AD4-
++ADw-meta charset+AD0AIg-UTF-8+ACIAPg-
++ADw-meta name+AD0AIg-viewport+ACI- content+AD0AIg-width+AD0-device-width, initial-scale+AD0-1.0+ACIAPg-
++ADw-title+AD4-IIUC CSE Batch-61 +AHw- Section C+ADw-/title+AD4-
+
++ADw-style+AD4-
+body +AHs-
+    margin: 0+ADs-
+    font-family: Arial, sans-serif+ADs-
+    background: linear-gradient(135deg, +ACM-0f2027, +ACM-203a43, +ACM-2c5364)+ADs-
+    color: white+ADs-
+    text-align: center+ADs-
++AH0-
+
+header +AHs-
+    padding: 40px 20px+ADs-
++AH0-
+
+h1 +AHs-
+    font-size: 40px+ADs-
+    letter-spacing: 2px+ADs-
++AH0-
+
+.section-box +AHs-
+    background: rgba(255, 255, 255, 0.1)+ADs-
+    margin: 20px auto+ADs-
+    padding: 20px+ADs-
+    width: 80+ACUAOw-
+    border-radius: 15px+ADs-
+    box-shadow: 0 0 20px rgba(0,255,255,0.4)+ADs-
++AH0-
+
+.student-list +AHs-
+    columns: 2+ADs-
+    font-size: 18px+ADs-
+    margin-top: 15px+ADs-
++AH0-
+
+footer +AHs-
+    margin-top: 40px+ADs-
+    padding: 20px+ADs-
+    background: rgba(0,0,0,0.3)+ADs-
++AH0-
+
+.btn +AHs-
+    background: cyan+ADs-
+    color: black+ADs-
+    padding: 10px 20px+ADs-
+    border: none+ADs-
+    border-radius: 20px+ADs-
+    cursor: pointer+ADs-
+    font-weight: bold+ADs-
+    transition: 0.3s+ADs-
++AH0-
+
+.btn:hover +AHs-
+    background: white+ADs-
++AH0-
++ADw-/style+AD4-
++ADw-/head+AD4-
+
++ADw-body+AD4-
+
++ADw-header+AD4-
+    +ADw-h1+AD4-IIUC CSE BATCH-61+ADw-/h1+AD4-
+    +ADw-h2+AD4-SECTION C+ADw-/h2+AD4-
+    +ADw-p+AD4-Department of Computer Science +ACY- Engineering+ADw-/p+AD4-
++ADw-/header+AD4-
+
++ADw-div class+AD0AIg-section-box+ACIAPg-
+    +ADw-h2+AD4A8ACfAJEAqADiAIAAjQDwAJ8AjgCT- Student List+ADw-/h2+AD4-
+    +ADw-div class+AD0AIg-student-list+ACIAPg-
+        Jubair+ADw-br+AD4-
+        Azmain+ADw-br+AD4-
+        Adnan+ADw-br+AD4-
+        Muhaimin+ADw-br+AD4-
+        Hamza+ADw-br+AD4-
+        Habib+ADw-br+AD4-
+        Rahat+ADw-br+AD4-
+        Yafe+ADw-br+AD4-
+        Safwan+ADw-br+AD4-
+        Tonmoy+ADw-br+AD4-
+        Wazed+ADw-br+AD4-
+        Junaein+ADw-br+AD4-
+        Saiful+ADw-br+AD4-
+        Yousuf+ADw-br+AD4-
+        Shihab+ADw-br+AD4-
+        Rajhan+ADw-br+AD4-
+        Adnan+ADw-br+AD4-
+        Safawan+ADw-br+AD4-
+        Osaid+ADw-br+AD4-
+        Ajwad+ADw-br+AD4-
+        Navid+ADw-br+AD4-
+        Mushf+ADw-br+AD4-
+        Naym+ADw-br+AD4-
+        Shanim+ADw-br+AD4-
+        Tahsin+ADw-br+AD4-
+        Shahed+ADw-br+AD4-
+        Imran+ADw-br+AD4-
+        Anoy+ADw-br+AD4-
+        Abid+ADw-br+AD4-
+        Atish+ADw-br+AD4-
+        Zihad+ADw-br+AD4-
+        Azizullah+ADw-br+AD4-
+        Omar+ADw-br+AD4-
+        Saikat+ADw-br+AD4-
+        Akhir Islam+ADw-br+AD4-
+        Insaad+ADw-br+AD4-
+        Shahariar+ADw-br+AD4-
+        Ashraful+ADw-br+AD4-
+    +ADw-/div+AD4-
++ADw-/div+AD4-
+
++ADw-div class+AD0AIg-section-box+ACIAPg-
+    +ADw-h2+AD4A8ACfAJMAhQ- Events+ADw-/h2+AD4-
+    +ADw-p+AD4-Upcoming Programming Contest +ACY- Tech Fest+ADw-/p+AD4-
+    +ADw-button class+AD0AIg-btn+ACIAPg-View More+ADw-/button+AD4-
++ADw-/div+AD4-
+
++ADw-footer+AD4-
+    +AMIAqQ- 2026 IIUC CSE Batch-61 +AHw- Section C  
+    +ADw-br+AD4-Designed by Akhir
++ADw-/footer+AD4-
+
++ADw-/body+AD4-
++ADw-/html+AD4-
